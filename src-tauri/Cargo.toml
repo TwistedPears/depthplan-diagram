@@ -43,7 +43,7 @@ tauri-plugin-wdio-webdriver = { version = "=1.4.0", optional = true }
 serde = { version = "1", features = ["derive"] }
 # Bookmark menus follow the authored map order across IPC, files and recovery.
 serde_json = { version = "1", features = ["preserve_order"] }
-rmcp = { version = "=3.4.0", features = ["server", "transport-io"] }
+rmcp = { version = "=3.9.0", features = ["server", "transport-io"] }
 tokio = { version = "1", features = ["full"] }
 uuid = { version = "1", features = ["v4", "serde"] }
 sha2 = "0.10"
